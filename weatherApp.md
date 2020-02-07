@@ -1,0 +1,1 @@
+![](https://github.com/SumanthMedavarapu/assignment-2/blob/master/weatheroutput.PNG)
